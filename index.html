@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kevin Palion | Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="welcome.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">Kevin's Website</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="courses.html">Courses</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="welcome" aria-labelledby="welcome-title">
+      <h2 id="welcome-title">Welcome</h2>
+      <p id="greeting" aria-live="polite">Hello, visitor!</p>
+      <p>It's <time id="current-time"></time> on <time id="current-date"></time>.</p>
+      <p id="weather" aria-live="polite">Checking the current weather in Detroit, Michigan</p>
+      <p id="last-visit" hidden></p>
+      <form id="name-form">
+        <label for="visitor-name">Your name</label>
+        <div class="form-row">
+          <input id="visitor-name" name="visitorName" autocomplete="given-name" maxlength="60" required>
+          <button type="submit">Save name</button>
+        </div>
+        <small id="name-status" role="status"></small>
+      </form>
+    </section>
+
+    <section class="panel intro" aria-labelledby="home-title">
+      <h1 id="home-title">Hi, I'm Kevin Palion.</h1>
+      <p>I'm a student at Oakland Community College studying Software Engineering. Outside class, I enjoy bike riding, listening to music, and playing video games.</p>
+    </section>
+
+    <div class="two-column">
+      <section class="panel" id="current-courses" aria-labelledby="classes-title">
+        <h2 id="classes-title">Current classes</h2>
+        <div class="table-scroll">
+          <table>
+            <caption>Fall 2026</caption>
+            <thead>
+              <tr><th scope="col">Course Code</th><th scope="col">Course Name</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">CIS 1440</th><td>Front-End Web Technologies</td></tr>
+              <tr><th scope="row">CIS 2151</th><td>JAVA Programming</td></tr>
+              <tr><th scope="row">COM 1290</th><td>Interpersonal Communication</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><a href="courses.html">See courses and descriptions</a></p>
+      </section>
+
+      <section class="panel favorite-games" aria-labelledby="favorites-title">
+        <div class="game-backgrounds" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <h2 id="favorites-title">Favorite games</h2>
+        <ol>
+          <li><a class="game-one" href="https://www.mobiusdigitalgames.com/outer-wilds.html">Outer Wilds</a></li>
+          <li><a class="game-two" href="https://www.nintendo.com/us/store/products/metroid-prime-remastered-switch/">Metroid Prime</a></li>
+          <li><a class="game-three" href="https://www.rockstargames.com/games/vicecity">GTA: Vice City</a></li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <footer class="wrap site-footer"><small>Kevin's Personal Website</small></footer>
+</body>
+</html>
